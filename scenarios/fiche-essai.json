@@ -1,0 +1,34 @@
+{
+  "titre": "Appel d'essai · Atelier Verre et Feu (personnage inventé)",
+  "interlocuteur": "Claire, gérante (personnage inventé)",
+  "type": "prospect",
+  "dureePrevue": 300,
+  "objectifs": [
+    {
+      "id": "budget",
+      "texte": "Budget",
+      "rappel": "son budget",
+      "indices": [
+        "prévu autour de",
+        "budget de"
+      ],
+      "voix": "eux"
+    },
+    {
+      "id": "decideur",
+      "texte": "Qui décide",
+      "rappel": "qui décide"
+    },
+    {
+      "id": "date",
+      "texte": "Date de démarrage",
+      "rappel": "la date de démarrage",
+      "indices": [
+        "février",
+        "en place pour le"
+      ],
+      "voix": "eux"
+    }
+  ],
+  "contexte": "Atelier de verre soufflé, vente en ligne depuis deux ans. Demande arrivée par le formulaire du site : « on se noie dans les commandes »."
+}

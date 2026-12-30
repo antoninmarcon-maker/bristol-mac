@@ -1,0 +1,12 @@
+Essai de voix du 25/12/2026 à 13 h 05, macOS 26.5.1, voix de synthèse « Thomas ».
+Phrase (12 mots) : « Je vais y réfléchir et je reviens vers vous la semaine prochaine. »
+Commande : bash outils/essai-voix.sh (elle appelle « bristol voix <son> --mots 12 »)
+
+normalement (say -r 175)
+    216 mots/min · 0 pause(s), 0,0 s · hauteur 124 Hz, variation 1,9 demi-tons
+plus vite (say -r 260)
+    293 mots/min · 0 pause(s), 0,0 s · hauteur 125 Hz, variation 1,9 demi-tons
+avec trois pauses (say -r 130, blancs de 0,6, 0,9 et 0,5 s)
+    107 mots/min · 3 pause(s), 2,2 s · hauteur 117 Hz, variation 2,8 demi-tons
+
+Ce sont des mesures physiques sur une voix de synthèse : des mots, des secondes, des hertz. Rien d'autre n'en est déduit.

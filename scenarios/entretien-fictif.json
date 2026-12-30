@@ -1,0 +1,38 @@
+{
+  "preparation": {
+    "titre": "Entretien · mission de développement (appel fictif)",
+    "interlocuteur": "Hugo, recruteur (personnage inventé)",
+    "type": "entretien",
+    "dureePrevue": 0,
+    "objectifs": [
+      { "id": "tarif", "texte": "Tarif journalier", "rappel": "le tarif journalier", "indices": ["par jour"], "voix": "eux" }
+    ],
+    "contexte": "Appel inventé pour le banc d'essai : il prouve qu'en entretien l'app ne calcule ni humeur, ni objection, ni signe d'intérêt."
+  },
+  "motsParSeconde": 2.8,
+  "latenceTranscription": 0.8,
+  "repliques": [
+    { "voix": "toi", "texte": "Bonjour Hugo. Avant de commencer, je fais transcrire l'appel par une IA pour mes notes, ça vous va ?" },
+    { "voix": "eux", "texte": "Oui, ça me va. Votre profil nous intéresse beaucoup, c'est parfait pour la mission." },
+    { "voix": "toi", "texte": "Merci. Du coup, en fait, je travaille surtout sur des outils internes, euh, des tableaux de bord et des automatisations." },
+    { "voix": "eux", "texte": "Très bien. Par contre votre tarif me paraît trop cher, on a prévu autour de quatre cents euros par jour." },
+    { "voix": "toi", "texte": "Je comprends. Du coup, on peut regarder ensemble ce qui rentre dans ce budget, et ce qui peut attendre." },
+    { "voix": "eux", "texte": "D'accord. Nous avons une équipe de six personnes, réparties entre Lyon et Nantes, et un point ensemble tous les lundis matin." },
+    { "voix": "toi", "texte": "C'est noté. Je peux venir sur place deux jours par mois, le reste du temps je travaille à distance." },
+    { "voix": "eux", "texte": "Ça correspond à notre organisation. Le projet dure quatre mois, avec une reprise de l'existant au début." },
+    { "voix": "toi", "texte": "Dans ce cas, je commencerais par lire le code et par écouter ceux qui s'en servent tous les jours." },
+    { "voix": "eux", "texte": "D'accord. Vous pourriez commencer quand ?" },
+    { "voix": "toi", "texte": "Dès le début du mois prochain. Merci Hugo, bonne journée." }
+  ],
+  "reponses": [],
+  "pannes": [],
+  "attendus": [
+    { "humeur": "coupée" },
+    { "objectif": "tarif" },
+    { "tic": "du coup", "fois": 2 },
+    { "tic": "en fait", "fois": 1 },
+    { "jamais": "Dis que tu transcris" },
+    { "carte": "Humeur de l'échange : Coupée : en entretien" },
+    { "carte": "Humeur de l'échange coupée pour cet appel" }
+  ]
+}

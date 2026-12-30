@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Bristol</string>
+	<key>CFBundleDisplayName</key>
+	<string>Bristol</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.antoninmarcon.bristol</string>
+	<key>CFBundleExecutable</key>
+	<string>Bristol</string>
+	<key>CFBundleIconFile</key>
+	<string>Bristol</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>fr</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.9</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Bristol écoute ton micro pendant un appel pour transcrire ce que tu dis. Le son n'est ni enregistré ni envoyé.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Bristol écoute le son de l'appel pour transcrire ce que dit ton interlocuteur. Le son n'est ni enregistré ni envoyé.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Bristol range la transcription et le bilan de tes appels dans le dossier Bristol de tes Documents.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Bristol transcrit l'appel sur ce Mac pour te souffler des notes.</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+.build/
+.build-test/
+sorties/*
+# La preuve des chiffres cités dans un post : refaite par outils/essai-voix.sh.
+!sorties/essai-voix.txt
+seances/
+Essais/genere/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+construit/
+.passe/
